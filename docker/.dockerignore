@@ -1,0 +1,150 @@
+# Кэш Python
+__pycache__
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Виртуальные окружения Python
+../venv/
+ENV/
+env/
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.pytest_cache/
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Visual Studio Code
+.vscode/
+.vscode
+*.code-workspace
+
+# PyCharm
+.idea/
+.idea
+*.iml
+*.iws
+*.ipr
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+.swp
+.swo
+*~
+.vim
+.DS_Store
+
+# Git файлы
+.git
+.gitignore
+.gitattributes
+.github/
+
+# Документация (не нужна в контейнере)
+docs/
+*.md
+README.md
+CHANGELOG.md
+LICENSE
+
+# Docker файлы
+docker-compose.yml
+docker-compose.override.yml
+docker-compose.prod.yml
+Dockerfile
+.dockerignore
+
+# Тесты (опционально, если не хотите их в образе)
+tests/
+pytest.ini
+.pytest_cache
+htmlcov/
+.coverage*
+test_*.py
+*_test.py
+
+# Файл�� с переменными окружения
+.env
+.env.local
+.env.*.local
+.envrc
+
+# Логи (создаются во время работы)
+logs/
+*.log
+*.log.*
+
+# Скомпилированные файлы
+*.class
+*.o
+*.a
+*.so
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+.directory
+.Trash-*
+
+# Специфичные для проекта файлы (если есть)
+*.bak
+*.tmp
+*.temp
+*.swp
+*.backup
+.project
+.pydevproject
+.settings/
+
+# Кэш-файлы
+*.cache
+
+# Временные файлы
+temp/
+tmp/
+.temp/
+
+# Локальные базы данных (будут созданы в контейнере)
+*.db
+*.sqlite
+*.sqlite3
+test_*.db
+
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Прочие файлы
+*.exe
+*.msi
+*.zip
+*.tar.gz
+__pycache__/
+.cache/
+dist/
+build/
+.eggs/
+*.egg-info/
+htmlcov/
+.tox/
+.coverage
